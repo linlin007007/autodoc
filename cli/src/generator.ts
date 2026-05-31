@@ -1,4 +1,4 @@
-﻿import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { resolve, dirname, basename } from "path";
 import { glob } from "glob";
 import OpenAI from "openai";

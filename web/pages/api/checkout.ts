@@ -1,4 +1,4 @@
-﻿import type { NextApiRequest, NextApiResponse } from "next";
+import type { NextApiRequest, NextApiResponse } from "next";
 
 const STRIPE_SECRET = process.env.STRIPE_SECRET_KEY || "";
 const PRICES: Record<string, string> = {

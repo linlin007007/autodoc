@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 
 const PLANS = [
   { id: "free", name: "Free", price: "$0", desc: "For personal projects", features: ["100 files/month", "Basic README gen", "Open source CLI"], cta: "Get Started", href: "https://github.com" },

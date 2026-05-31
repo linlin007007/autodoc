@@ -1,4 +1,4 @@
-﻿export default function Success() {
+export default function Success() {
   return (
     <div style={{ textAlign: "center", padding: "120px 24px", maxWidth: 600, margin: "0 auto" }}>
       <div style={{ fontSize: 64, marginBottom: 24 }}>🎉</div>
