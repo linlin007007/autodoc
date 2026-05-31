@@ -1,0 +1,12 @@
+﻿{
+  "name": "autodoc",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-powered auto-documentation generator",
+  "workspaces": ["cli", "web"],
+  "scripts": {
+    "cli": "npm run start -w cli",
+    "web": "npm run dev -w web",
+    "build": "npm run build -w cli && npm run build -w web"
+  }
+}
